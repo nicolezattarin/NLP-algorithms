@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cover.png" alt="Cover: an open book whose lines turn into tokens and a graph of words" width="100%" />
+  <img src="assets/cover.png" alt="Words that most often follow the word the, with line thickness by probability" width="100%" />
 </p>
 
 # Natural Language Processing algorithms
